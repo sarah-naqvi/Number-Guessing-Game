@@ -36,9 +36,8 @@ Loops and conditionals
 Taking user input
 Using the random module
 
-Author
+##Author
 
-Sarah Naqvi 🌻
+Sarah Naqvi 
 A BCA student exploring Python and building projects to strengthen programming skills.
-
 🔗 Connect with me: www.linkedin.com/in/sarah-naqvi-4362a7323 | https://github.com/sarah-naqvi
